@@ -1,0 +1,8 @@
+# .dockerignore
+node_modules
+coverage
+.git
+.gitlab-ci.yml
+.env*
+docs
+test
